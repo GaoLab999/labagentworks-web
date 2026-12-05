@@ -22,7 +22,7 @@ export default function Page() {
               <p id="download-status" className="availability-note">Download not yet available. This candidate is awaiting final interactive Windows acceptance.</p>
             </>}
             <p className="caption">Windows x64</p>
-            <p><strong>Already using scRNA-agent?</strong> Finish active analysis or setup, open this installer, select your current WSL distribution and choose <strong>Install / Update</strong> (Install / update application). Your projects, results, configuration and compatible environments remain in place.</p>
+            <p><strong>Already using scRNA-agent?</strong> Finish active analysis, then use Workbench’s <strong>Check updates</strong> and <strong>Update &amp; Restart</strong>. You can also open this installer, select your current WSL distribution and choose <strong>Install / Update</strong>. Projects, results, authentication and compatible environments remain in place.</p>
             <Link href="#installation" className="text-link">See the three setup steps ↓</Link>
           </div>
           <div className="release-card">
@@ -90,7 +90,7 @@ export default function Page() {
       <Section id="trial" eyebrow="Access & accounts" title="Free research evaluation. No payment."><TrialDetails /></Section>
       <Section eyebrow="Research use & support" title="Explore carefully. Keep control of your work." className="tinted">
         <div className="split">
-          <div><h3>Research beta, with researcher review</h3><p>This is evaluation software. Review analysis choices, annotations and biological interpretations. Results are not guaranteed to be accurate, and the application is not for clinical diagnostic use.</p><p>Scientific computation and project storage are local. Prompts and shared context may be sent to Codex-related services; review the <Link className="text-link" href="/privacy">privacy model</Link> and your institution’s requirements.</p></div>
+          <div><h3>Research beta, with researcher review</h3><p>This is evaluation software. Review analysis choices, annotations and biological interpretations. Results are not guaranteed to be accurate, and the application is not for clinical diagnostic use.</p><p>Scientific computation and project storage are local. Prompts and relevant bounded, non-sensitive scientific results may be sent to the configured LLM for interpretation; review the <Link className="text-link" href="/privacy">privacy model</Link> and your institution’s requirements.</p></div>
           <div><h3>Unsigned Windows installer</h3><p>The EXE is not Authenticode-signed. Windows may show an Unknown Publisher or SmartScreen warning, and institutional security policies may block installation. Do not disable security protections. Ask your IT team or wait for a signed release if your organization requires one.</p><p>Questions about installation or evaluation access? <a className="text-link" href={`mailto:${site.email}`}>{site.email}</a></p><Link className="text-link" href="/contact">Contact & support ↗</Link></div>
         </div>
       </Section>

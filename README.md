@@ -56,25 +56,25 @@ Production uses the existing GitHub-connected Cloudflare Pages project
 There is no repository GitHub Actions deployment workflow: a push to `main`
 triggers the Cloudflare Pages GitHub check. Preserve that integration.
 
-Public Windows research beta: **0.3.0-beta.1**. The EXE is not Authenticode-signed.
+Public Windows research beta: **0.3.0-beta.5**. The EXE is not Authenticode-signed.
 Automated packaging/native Windows checks passed; full interactive Windows/WSL
 qualification remains pending. Public distribution was explicitly requested.
 
-- Application source: `9ef73fb33dfe0f14245d378588cf3ec483d3c9f4`.
+- Application source: `a11442094ec23a819af728c3466828d62cd47b75`.
 - Scientific runtime: `0.1.0-alpha.3`.
-- Successful installer run: `GaoLab999/scrna-agent/actions/runs/44236431232`.
-- Artifact: `scrna-agent-windows-private-beta` (ID `14397895527`).
-- EXE size: 2,553,344 bytes.
-- SHA-256: `4cf3c42eef954d5eef29b77633626fe402b4944c595c24ab6bdc4f25bc796656`.
+- Successful installer run: `GaoLab999/scrna-agent/actions/runs/47481884848`.
+- Artifact: `scrna-agent-windows-private-beta`.
+- EXE size: 2,580,480 bytes.
+- SHA-256: `6adf87a9e6d3b3f7a6958c2be667b02cb5e8885bebaceb48dac0e677941b43aa`.
 
 The application repository is private. Distribute only the unchanged installer,
 checksum files, and build manifest as GitHub Release assets in this existing
 public website repository. No application rebuild, source publication or new
 hosting infrastructure is needed.
-Release tag: `scrna-agent-windows-0.3.0-beta.1-9ef73fb`.
+Release tag: `scrna-agent-windows-0.3.0-beta.5-a114420`.
 
 The download page pins the verified build:
-https://github.com/GaoLab999/labagentworks-web/releases/download/scrna-agent-windows-0.3.0-beta.1-9ef73fb/scRNA-agent-Setup.exe
+https://github.com/GaoLab999/labagentworks-web/releases/download/scrna-agent-windows-0.3.0-beta.5-a114420/scRNA-agent-Setup.exe
 
 The existing stable public alias also resolves to this release:
 https://github.com/GaoLab999/labagentworks-web/releases/latest/download/scRNA-agent-Setup.exe
@@ -86,10 +86,12 @@ mean production qualification. The release title, notes, and website explicitly
 identify the software as a research beta. Use a new commit-specific tag when the
 application version is unchanged; retain previous releases for reproducibility.
 
-Existing users should finish active analysis/setup, open the new installer, select
-their current WSL distribution and choose **Install / Update** (**Install / update
-application**). Projects, results, configuration and compatible environments remain
-in place. There is no background auto-update.
+Existing users should finish active analysis and use Workbench **Check for updates →
+Update & Restart**. The signed beta channel was published by application run
+`47480959167`; beta.1 and beta.4 manifests are compatible. Alternatively, open the
+installer, select the existing WSL distribution and choose **Install / Update**.
+Projects, results, authentication and compatible environments remain in place.
+There is no silent background activation.
 
 For future releases, retrieve the successful Actions installer artifact, verify
 its EXE against the expected checksum, manifest and checksum file, upload the
@@ -229,3 +231,25 @@ uses Cloudflare Pages Functions, private R2 delivery and a D1 attempt counter.
 Existing scRNA-agent downloads are unchanged. Its runtime bindings and encrypted secrets are configured in the existing Pages
 project; the earlier static-only setup applies to the existing pages. Follow [NIH deployment instructions](NIH_DOWNLOAD_DEPLOYMENT.md)
 before merging or deploying. Missing configuration blocks NIH downloads.
+
+
+## Windows beta.5 publication closeout (2026-12-05)
+
+Base website main: `121428d`, initially clean. Category A: README.md,
+`src/lib/site.ts`, `src/app/download/page.tsx`, `src/app/privacy/page.tsx`,
+`src/components/diagrams.tsx`. No B/C/E dirty files; ignored build/review artifacts
+remain outside the commit. Windows metadata pins the verified same-SHA signed
+application/native installer; macRelease is unchanged. Privacy copy now explains
+bounded derived scientific results shared with the configured LLM and local raw
+data/computation. Existing NIH content, bindings and delivery are unchanged.
+
+Checks: lint (zero errors; three pre-existing ignored review-script warnings),
+TypeScript/static Webpack export, six NIH download regressions, exact installer
+checksum/manifest/source, and anonymous public download verification. Full native
+interactive Windows/WSL acceptance and ordinary-account live update discovery were
+not performed; server-side beta publication verification and installed updater
+fixtures passed. Application EXE remains unsigned by Authenticode; inner payload
+uses the existing application signature. No infrastructure or dependency changes.
+
+Reviewed publication commit:
+`git commit -m "Publish Windows beta.5 and clarify scientific result privacy"`.

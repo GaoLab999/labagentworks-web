@@ -12,7 +12,7 @@ export default function Page() {
     <>
       <Hero
         eyebrow="Scientific-data privacy model"
-        title="Your scientific data stay on your computer."
+        title="Raw data and scientific computation stay local."
         description="Local-first is an architectural choice: raw matrices and large scientific datasets stay in your local workspace, where scientific computation takes place."
       />
       <Section className="tinted">
@@ -22,19 +22,19 @@ export default function Page() {
         <div className="feature-grid">
           <FeatureCard
             title="Raw data and computation"
-            description="Raw matrices are handled locally by R/Python scientific environments. The protected Core does not need to receive the raw dataset."
+            description="Raw matrices are handled locally by R/Python scientific environments. Account and update services do not receive scientific datasets."
           />
           <FeatureCard
             title="Project files and outputs"
-            description="Local project files, figures, tables, and reports remain under your control. You choose how to store, back up, and share them."
+            description="Original files, figures, tables and reports remain local. Appropriate derived result content may be shared with your configured LLM during routine inspection; large outputs are paged or reduced locally."
           />
           <FeatureCard
-            title="Protected Core services"
-            description="The Core provides workflow guidance, scientific skills, account and entitlement services, and updates. These connected services are distinct from raw-data computation."
+            title="Account and update services"
+            description="Remote services provide accounts, entitlement and application updates. Scientific workflow guidance, skills and execution are part of the local application."
           />
           <FeatureCard
             title="Your AI/model provider"
-            description="Your chosen provider supports reasoning and execution. Prompts and shared project context may leave your computer; local computation does not mean all AI interaction is offline."
+            description="Your configured LLM receives prompts and relevant bounded, non-sensitive scientific results—such as gene lists, statistical tables and report text—to interpret findings and design further local analyses. Raw matrices, full Seurat/H5AD objects, credentials and patient identifiers are not automatically shared."
           />
         </div>
       </Section>

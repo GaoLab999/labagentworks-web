@@ -110,7 +110,7 @@ export function ArchitectureDiagram() {
         </p>
       </div>
       <div className="core-connector" aria-hidden="true">
-        <span>Guidance</span>
+        <span>Account & updates</span>
         <b>←</b>
       </div>
       <aside className="core-zone">
@@ -118,26 +118,23 @@ export function ArchitectureDiagram() {
           ✳
         </span>
         <p className="eyebrow">Connected service</p>
-        <h3>Protected Core</h3>
+        <h3>Account & updates</h3>
         <p>
-          Specialized guidance.
+          Application services.
           <br />
           Continuously maintained.
         </p>
         <ul>
-          <li>Workflow guidance</li>
-          <li>Scientific skills</li>
-          <li>Reusable experience</li>
           <li>Account & entitlement</li>
-          <li>Workflow updates</li>
+          <li>Signed application updates</li>
         </ul>
-        <p className="core-note">The Core does not need your raw dataset.</p>
+        <p className="core-note">Scientific guidance and computation stay local.</p>
       </aside>
       <div className="model-note">
         <span className="micro">YOUR MODEL ACCESS</span>
         <p>
-          Your own AI provider supports reasoning and execution. Prompts and
-          shared project context may leave your computer and are subject to that
+          Your configured LLM supports reasoning. Prompts and relevant bounded
+          scientific results may leave your computer and are subject to that
           provider’s policies.
         </p>
       </div>

@@ -21,13 +21,13 @@ export function metadata(
 // Keep version/checksum and the versioned asset together when publishing updates.
 export const release = {
   approved: true,
-  version: "0.3.0-beta.1",
+  version: "0.3.0-beta.5",
   runtimeVersion: "0.1.0-alpha.3",
-  url: "https://github.com/GaoLab999/labagentworks-web/releases/download/scrna-agent-windows-0.3.0-beta.1-9ef73fb/scRNA-agent-Setup.exe",
-  versionedUrl: "https://github.com/GaoLab999/labagentworks-web/releases/download/scrna-agent-windows-0.3.0-beta.1-9ef73fb/scrna-agent-setup-0.3.0-beta.1.exe",
-  notesUrl: "https://github.com/GaoLab999/labagentworks-web/releases/tag/scrna-agent-windows-0.3.0-beta.1-9ef73fb",
-  sourceCommit: "9ef73fb33dfe0f14245d378588cf3ec483d3c9f4",
-  sha256: "4cf3c42eef954d5eef29b77633626fe402b4944c595c24ab6bdc4f25bc796656",
+  url: "https://github.com/GaoLab999/labagentworks-web/releases/download/scrna-agent-windows-0.3.0-beta.5-a114420/scRNA-agent-Setup.exe",
+  versionedUrl: "https://github.com/GaoLab999/labagentworks-web/releases/download/scrna-agent-windows-0.3.0-beta.5-a114420/scrna-agent-setup-0.3.0-beta.5.exe",
+  notesUrl: "https://github.com/GaoLab999/labagentworks-web/releases/tag/scrna-agent-windows-0.3.0-beta.5-a114420",
+  sourceCommit: "a11442094ec23a819af728c3466828d62cd47b75",
+  sha256: "6adf87a9e6d3b3f7a6958c2be667b02cb5e8885bebaceb48dac0e677941b43aa",
 };
 // Verified against the Actions artifact and an anonymous public download.
 // Mac remains a prerelease; preserve the Windows latest-release alias when publishing.
